@@ -154,14 +154,6 @@ main > :is(.hero, .section):not([hidden]) ~ .section:not([hidden]) { border-top:
   padding: clamp(20px, 2.8vw, 42px);
   background: var(--white);
 }
-.service-card::before {
-  content: "";
-  display: block;
-  width: 22px;
-  height: 6px;
-  margin-bottom: clamp(15px, 2vw, 30px);
-  background: repeating-linear-gradient(125deg, var(--ink) 0 2px, transparent 2px 5px);
-}
 .service-card p { max-width: 36ch; }
 .technology-panel, .case-grid > section { min-width: 0; padding: clamp(20px, 3vw, 30px); border: 1px solid var(--line); }
 .service-card p, .process-list p, .case-grid p { margin-top: 8px; }
