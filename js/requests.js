@@ -18,7 +18,7 @@ requestForm.addEventListener("submit", (event) => {
   }
 
   const message = [
-    "Заявка на разработку · MasterFresh",
+    "Заявка на разработку · Fresh",
     `Имя: ${name}`,
     `Направление: ${service}`,
     "",
